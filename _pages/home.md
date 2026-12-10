@@ -21,7 +21,7 @@ I am a postdoctoral researcher in the [Department of Electrical and Computer Eng
 
 My research examines how the physical behavior of AI hardware shapes both compute accuracy and information leakage. In analog in-memory computing (IMC), the digitized readout is a noisy observation of an ideal dot product. Taking a communication-inspired view of this computation allows us to characterize energy-accuracy trade-offs and guide the design of an accuracy-boosted 22 nm MRAM IMC chip. The same noisy readout can expose stored weights to attackers. Thus, design choices that improve accuracy also shape the attack surface for information leakage.
 
-Beyond IMC, timing, memory access, and power activity can reveal protected data, while hardware faults can alter inference. My goal is to model accelerator accuracy, energy efficiency, information leakage, and fault sensitivity together, then use these models to guide circuit, architecture, and algorithm co-design toward secure, energy-efficient AI accelerators on the Pareto frontier of energy, accuracy, and security. My recent work includes:
+Extending this analysis to commercial AI accelerators, my research also characterized how timing, memory access, and power activity can reveal protected data, while hardware faults can alter inference. My goal is to model accelerator accuracy, energy efficiency, information leakage, and fault sensitivity together, then use these models to guide circuit, architecture, and algorithm co-design toward secure, energy-efficient AI accelerators on the Pareto frontier of energy, accuracy, and security. My recent work includes:
 
 **Energy-efficient eNVM in-memory computing accelerator design**
 
